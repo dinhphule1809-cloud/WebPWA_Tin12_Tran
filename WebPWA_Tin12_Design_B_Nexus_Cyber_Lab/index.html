@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#091426">
+  <meta name="description" content="TIN12 NEXUS — phòng thí nghiệm số để luyện tập Mạng máy tính và Cơ sở dữ liệu, nạp đề Word và học ngoại tuyến.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>TIN12 NEXUS — Digital Learning Lab</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+</head>
+<body>
+  <div class="app-container theme-cyber" id="top">
+    <header class="app-header">
+      <div class="header-left">
+        <a class="brand-lockup" href="#top" aria-label="TIN12 Nexus - Trang chủ"><span class="brand-symbol"><span>N12</span><i></i></span><span class="brand-copy"><strong>TIN12 <b>NEXUS</b></strong><small>DIGITAL LEARNING LAB</small></span></a>
+      </div>
+      <nav class="top-nav" aria-label="Điều hướng chính"><a href="#quiz-card" class="top-nav-active">LAB / Ôn luyện</a><a href="#mission-panel">Bản đồ kiến thức</a></nav>
+      <div class="header-right"><span id="connection-badge" class="badge-online">Trực tuyến</span><button id="btn-open-import" class="btn-icon" type="button" title="Nạp đề thi Word hoặc dán văn bản"><span class="import-symbol">＋</span> NẠP ĐỀ</button></div>
+    </header>
+
+    <section class="hero-band" aria-label="Giới thiệu phòng học số">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-pulse"></span> SYSTEM ONLINE <span class="eyebrow-divider">/</span> STEM LEARNING ENVIRONMENT</p>
+        <h2>THINK<br><span>BEYOND</span><br>THE SCREEN<span class="hero-period">.</span></h2>
+        <p class="hero-description">Phòng luyện tập Tin học 12. Kết nối tư duy mạng máy tính với logic của cơ sở dữ liệu.</p>
+        <div class="hero-actions"><a href="#quiz-card" class="hero-link">BẮT ĐẦU LUYỆN TẬP <span>↘</span></a><span class="hero-subnote">LEARN / TEST / UNDERSTAND</span></div>
+      </div>
+      <div class="hero-art" aria-label="Infographic mô hình kết nối dữ liệu">
+        <div class="orbit-label orbit-label-top">DATA FLOW <span>01</span></div>
+        <svg class="nexus-graphic" viewBox="0 0 440 330" role="img" aria-label="Infographic các lớp kết nối dữ liệu">
+          <defs><linearGradient id="nexusLine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5ce7dc"/><stop offset=".52" stop-color="#8c7cff"/><stop offset="1" stop-color="#ffbd70"/></linearGradient><filter id="nexusGlow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+          <circle cx="220" cy="160" r="118" fill="none" stroke="#314b69" stroke-width="1" stroke-dasharray="3 8"/><circle cx="220" cy="160" r="84" fill="none" stroke="#314b69" stroke-width="1"/><circle cx="220" cy="160" r="49" fill="rgba(92,231,220,.06)" stroke="#5ce7dc" stroke-width="1.5"/>
+          <path d="M220 41V111M220 209V280M101 160H171M269 160H339M137 77l48 48M255 195l48 48M303 77l-48 48M185 195l-48 48" stroke="url(#nexusLine)" stroke-width="2" fill="none"/>
+          <path d="M220 41 303 77 339 160 303 243 220 280 137 243 101 160 137 77Z" stroke="#536d8b" stroke-width="1" fill="none" opacity=".6"/>
+          <g filter="url(#nexusGlow)"><circle cx="220" cy="41" r="7" fill="#5ce7dc"/><circle cx="303" cy="77" r="7" fill="#9c8bff"/><circle cx="339" cy="160" r="7" fill="#ffbd70"/><circle cx="303" cy="243" r="7" fill="#5ce7dc"/><circle cx="220" cy="280" r="7" fill="#9c8bff"/><circle cx="137" cy="243" r="7" fill="#ffbd70"/><circle cx="101" cy="160" r="7" fill="#5ce7dc"/><circle cx="137" cy="77" r="7" fill="#9c8bff"/></g>
+          <circle cx="220" cy="160" r="25" fill="#0e2139" stroke="#5ce7dc" stroke-width="2"/><text x="220" y="156" text-anchor="middle" fill="#eafcff" font-size="10" font-weight="800" letter-spacing="1">TIN</text><text x="220" y="170" text-anchor="middle" fill="#5ce7dc" font-size="10" font-weight="800">12</text>
+          <g fill="#9cb2cb" font-size="9" font-family="Arial,sans-serif" letter-spacing="1.5"><text x="220" y="20" text-anchor="middle">NETWORK</text><text x="368" y="164">ROUTING</text><text x="220" y="309" text-anchor="middle">DATABASE</text><text x="15" y="164">LOGIC</text></g>
+        </svg>
+        <div class="orbit-label orbit-label-bottom"><span class="orbit-dot"></span> CONNECTED KNOWLEDGE <span>02 / 02</span></div>
+      </div>
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+    </section>
+
+    <section class="feature-strip" aria-label="Tính năng hệ thống">
+      <div class="feature-item"><span class="feature-index">01</span><div><strong>DUAL QUESTION MODE</strong><small>Trắc nghiệm / Đúng – Sai</small></div><span class="feature-arrow">↗</span></div>
+      <div class="feature-item"><span class="feature-index">02</span><div><strong>SMART IMPORT</strong><small>DOCX / PASTE TEXT</small></div><span class="feature-arrow">↗</span></div>
+      <div class="feature-item"><span class="feature-index">03</span><div><strong>OFFLINE ENGINE</strong><small>PWA / LOCAL STORAGE</small></div><span class="feature-arrow">↗</span></div>
+    </section>
+
+    <div class="exam-status-bar"><div class="exam-info"><span class="exam-icon">◈</span><span id="exam-source-title">Đề thi: Đang tải ngân hàng câu hỏi...</span></div><button id="btn-reset-default" class="btn-link hidden" type="button" onclick="resetToDefaultExam()">KHÔI PHỤC MẶC ĐỊNH ↺</button></div>
+
+    <section class="progress-section" aria-label="Tiến độ bài làm"><div class="progress-info"><span id="progress-text">Đang tải câu hỏi...</span><span id="current-score-text">Điểm: 0.00</span></div><div class="progress-bar-bg" role="progressbar" aria-label="Tiến độ làm bài" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progress-bar-fill" class="progress-bar-fill" style="width:0%"></div></div></section>
+
+    <div class="content-grid">
+      <main class="main-content">
+        <div id="quiz-card" class="quiz-card">
+          <div class="quiz-topline"><span class="quiz-code">NEXUS / QUESTION INTERFACE</span><span class="quiz-live"><i></i> ACTIVE SESSION</span></div>
+          <div class="card-header"><span id="question-topic" class="badge-topic">Chủ đề B: Mạng máy tính</span><span id="question-type-badge" class="badge-type">Trắc nghiệm</span></div>
+          <div class="question-heading"><span class="question-index-mark">Q</span><div><span class="question-overline">CHALLENGE YOUR LOGIC</span><div id="question-body"><p id="question-text" class="question-text">Đang nạp ngân hàng câu hỏi...</p></div></div></div>
+          <div class="answer-divider"><span>CHỌN CÂU TRẢ LỜI</span><span class="answer-divider-line"></span><span>01 / 04</span></div>
+          <div id="options-container" class="options-container"></div>
+          <div id="explanation-box" class="explanation-box hidden"><div class="explanation-title"><span>✓</span> KNOWLEDGE FEEDBACK</div><div id="explanation-text" class="explanation-text"></div></div>
+        </div>
+
+        <div id="result-screen" class="result-screen hidden"><div class="result-card"><div class="result-overline">SESSION COMPLETED / REPORT</div><div class="trophy-icon">✧</div><h2 class="result-title">KẾT QUẢ<br>LUYỆN TẬP</h2><div class="score-display"><span id="final-score" class="big-score">0.0</span><span class="max-score">/ 10.0</span></div><p id="result-evaluation" class="result-evaluation">Bạn đã hoàn thành bài ôn tập!</p><div class="result-stats"><div class="stat-item"><span class="stat-label">TỶ LỆ ĐIỂM ĐẠT ĐƯỢC</span><span id="stat-percent" class="stat-value text-primary">0%</span></div><div class="stat-item"><span class="stat-label">TỔNG SỐ CÂU HỎI</span><span id="stat-total-q" class="stat-value">0</span></div></div><div class="result-actions"><button class="btn btn-primary" type="button" onclick="restartQuiz()">LÀM LẠI ĐỀ THI ↻</button><button class="btn btn-secondary" type="button" onclick="restartWithShuffle()">XÁO TRỘN NGẪU NHIÊN ⤨</button><button class="btn btn-outline" type="button" onclick="openImportModal()">NẠP ĐỀ THI KHÁC ＋</button></div></div></div>
+
+        <footer id="quiz-footer" class="app-footer"><div class="footer-hint"><span class="footer-hint-dot"></span><span>Chọn đáp án của bạn trước khi xác nhận.</span></div><div class="footer-actions"><button id="btn-submit" class="btn btn-action" type="button" onclick="handleSubmitAnswer()">KIỂM TRA ĐÁP ÁN <span>↗</span></button><button id="btn-next" class="btn btn-primary hidden" type="button" onclick="handleNextQuestion()">CÂU TIẾP THEO <span>→</span></button></div></footer>
+      </main>
+
+      <aside id="mission-panel" class="learning-rail" aria-label="Bản đồ kiến thức và hướng dẫn">
+        <section class="side-card mission-card"><div class="panel-top"><span class="panel-code">NEXUS MAP / 01</span><span class="panel-status"><i></i> READY</span></div><h3>KNOWLEDGE<br><span>NETWORK</span></h3><p class="side-card-intro">Hai miền kiến thức, một hệ tư duy có cấu trúc.</p>
+          <div class="topic-map"><div class="topic-node node-network"><span class="node-icon">⌘</span><div><b>MẠNG MÁY TÍNH</b><small>Thiết bị · Giao thức · Kết nối</small></div><span class="node-id">A1</span></div><div class="topic-bridge"><span></span><i>↕</i><span></span></div><div class="topic-node node-database"><span class="node-icon">▦</span><div><b>CƠ SỞ DỮ LIỆU</b><small>Bảng · Khóa · Truy vấn</small></div><span class="node-id">B2</span></div></div>
+          <div class="panel-footnote"><span>CORE SUBJECTS</span><span>02 DOMAINS</span></div>
+        </section>
+        <section class="side-card protocol-card"><div class="panel-code">LEARNING PROTOCOL / 02</div><h4>4 bước xử lý câu hỏi</h4><div class="protocol-list"><div><span>01</span><p><b>SCAN</b><small>Đọc và tìm từ khóa</small></p></div><div><span>02</span><p><b>THINK</b><small>Phân tích dữ kiện</small></p></div><div><span>03</span><p><b>SELECT</b><small>Chọn câu trả lời</small></p></div><div><span>04</span><p><b>REVIEW</b><small>Đọc lời giải thích</small></p></div></div></section>
+        <div class="lab-note"><span class="lab-note-icon">✳</span><div><b>THINK IN SYSTEMS</b><p>Hiểu mối liên hệ giữa dữ liệu, thiết bị và cách thông tin vận hành.</p></div></div>
+      </aside>
+    </div>
+    <footer class="workspace-footer"><span>TIN12 NEXUS <b>/</b> DIGITAL LEARNING LAB</span><span>BUILT FOR CURIOUS MINDS <i>●</i></span></footer>
+
+    <div id="import-modal" class="modal-backdrop hidden"><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="import-modal-title" tabindex="-1"><div class="modal-header"><div class="modal-title-group"><span class="modal-overline">NEXUS / DATA INGESTION</span><h3 id="import-modal-title" class="modal-title">NẠP ĐỀ THI</h3><span class="modal-subtitle">Nạp dữ liệu câu hỏi vào phiên luyện tập.</span></div><button id="btn-close-modal" type="button" class="btn-close-modal" aria-label="Đóng cửa sổ nạp đề" onclick="closeImportModal()">&times;</button></div><div class="modal-body"><div class="format-guide-box"><b>FORMAT CHECKLIST</b><ul><li><b>Trắc nghiệm:</b> <code>Câu 1: ...</code>, đủ <code>A.</code>, <code>B.</code>, <code>C.</code>, <code>D.</code> và <code>Đáp án: B</code>.</li><li><b>Đúng / Sai:</b> đủ <code>a)</code>, <code>b)</code>, <code>c)</code>, <code>d)</code>, có đánh dấu <code>(Đúng)</code>, <code>(Sai)</code> hoặc đáp án tổng hợp.</li></ul></div><div class="modal-tabs"><button id="tab-btn-docx" class="modal-tab active" type="button" onclick="switchImportTab('docx')">01 / WORD DOCX</button><button id="tab-btn-text" class="modal-tab" type="button" onclick="switchImportTab('text')">02 / PASTE TEXT</button></div><div id="tab-content-docx" class="tab-content active"><button type="button" class="file-dropzone" onclick="document.getElementById('docx-input').click()" aria-controls="docx-input"><span class="dropzone-icon">＋</span><span class="dropzone-text"><b>Chọn tệp .DOCX</b> từ thiết bị</span><span class="dropzone-sub">Xử lý cục bộ trên trình duyệt — không tải lên máy chủ.</span></button><input type="file" id="docx-input" accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document" class="visually-hidden" aria-label="Chọn tệp Word DOCX" tabindex="-1" onchange="handleDocxFileSelect(event)"><div id="docx-filename-badge" class="file-name-badge hidden"><span>Đã chọn: <b id="docx-filename-text"></b></span></div></div><div id="tab-content-text" class="tab-content hidden"><p class="tab-hint">Dán nội dung đã sao chép từ PDF, sách hoặc website.</p><textarea id="paste-text-input" class="paste-textarea" rows="8" aria-label="Dán nội dung đề thi" placeholder="Dán nội dung đề thi vào đây..."></textarea></div><div id="import-msg" class="import-msg hidden" role="status" aria-live="polite" aria-atomic="true"></div></div><div class="modal-footer"><button class="btn btn-secondary" type="button" onclick="closeImportModal()">ĐÓNG</button><button id="btn-do-import" class="btn btn-primary" type="button" onclick="executeImport()">PHÂN TÍCH & BẮT ĐẦU <span>↗</span></button></div></div></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
